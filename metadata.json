@@ -1,0 +1,8 @@
+{
+  "name": "ReadySite Admin Elite",
+  "description": "Premium, mobile-first admin ecosystem for high-scale website marketplaces.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
